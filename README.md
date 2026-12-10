@@ -39,11 +39,11 @@ Nagłówek i stopka są skopiowane w każdym pliku HTML. Zmiana menu = ta sama z
 
 ## Domena – podmiana w jednym kroku
 
-Wszystkie adresy kanoniczne, `og:url`, `og:image`, JSON-LD, `sitemap.xml` i `robots.txt` używają tokenu `https://TWOJA-DOMENA.pl`. Po podpięciu domeny (np. `https://slowikowska-krolik.pl`) uruchom w katalogu repozytorium:
+Wszystkie adresy kanoniczne, `og:url`, `og:image`, JSON-LD, `sitemap.xml` i `robots.txt` używają obecnie adresu `https://izabela-fizjoterapia.vercel.app`. Po podpięciu własnej domeny (np. `https://slowikowska-krolik.pl`) uruchom w katalogu repozytorium:
 
 ```
-grep -rl 'https://TWOJA-DOMENA.pl' --include='*.html' --include='*.xml' --include='*.txt' . \
-  | xargs sed -i 's#https://TWOJA-DOMENA.pl#https://slowikowska-krolik.pl#g'
+grep -rl 'https://izabela-fizjoterapia.vercel.app' --include='*.html' --include='*.xml' --include='*.txt' . \
+  | xargs sed -i 's#https://izabela-fizjoterapia.vercel.app#https://slowikowska-krolik.pl#g'
 ```
 
 (na macOS: `sed -i ''` zamiast `sed -i`). Podobnie Instagram: `HANDLE-INSTAGRAM` → właściwa nazwa konta:
@@ -71,7 +71,7 @@ npx serve .
 
 ## Do uzupełnienia przed publikacją (placeholdery)
 
-- [ ] `https://TWOJA-DOMENA.pl` – docelowa domena (komenda wyżej)
+- [ ] Własna domena zamiast `izabela-fizjoterapia.vercel.app` (komenda wyżej)
 - [ ] `HANDLE-INSTAGRAM` – nazwa konta na Instagramie (stopka, `/o-mnie`)
 - [ ] `[CZAS WIZYTY]` – strona główna, `/pierwsza-wizyta`, `/cennik`
 - [ ] `[ODPOWIEDŹ IZY]` – wizyta w czasie miesiączki (strona główna, `/pierwsza-wizyta`)
