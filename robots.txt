@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Po podpięciu domeny dopisz adres mapy witryny, np.:
-# Sitemap: https://TWOJA-DOMENA.pl/sitemap.xml
+Sitemap: https://TWOJA-DOMENA.pl/sitemap.xml
